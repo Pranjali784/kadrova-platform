@@ -1,0 +1,4 @@
+Name: Rohan Verma
+Email: rohan.verma@example.com
+Skills: Java 21, Spring Boot, Spring Security, JWT, RBAC, Spring Data JPA, Hibernate, MySQL, PostgreSQL, Docker, REST APIs, Git, Maven.
+Experience: 2 years as Backend Developer building SaaS APIs, JWT authentication, and Dockerized Spring Boot microservices on MySQL.

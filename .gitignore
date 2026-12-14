@@ -1,24 +1,8 @@
-cat << 'EOF' > .gitignore
-# Secrets & local overrides
 .env
 .env.local
-*.env.local
-
-# Maven & Java build outputs
 target/
-!.mvn/wrapper/maven-wrapper.jar
-*.jar
-*.war
-*.log
-
-# Node & Vite build outputs
 node_modules/
 dist/
-dist-ssr/
-
-# IDE & macOS metadata
 .idea/
 *.iml
-.vscode/
 .DS_Store
-EOF

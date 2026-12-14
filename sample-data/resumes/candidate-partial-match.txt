@@ -1,0 +1,4 @@
+Name: Ananya Nair
+Email: ananya.nair@example.com
+Skills: Core Java, OOP, Collections, SQL, MySQL, HTML, CSS, JavaScript.
+Experience: 1 year as Junior Software Engineer maintaining legacy JDBC applications and writing SQL reporting queries. Familiar with Git, learning Spring Boot.

@@ -1,0 +1,4 @@
+Name: Kabir Mehta
+Email: kabir.mehta@example.com
+Skills: Figma, Adobe Photoshop, UI/UX Wireframing, User Research, Canva, Social Media Marketing.
+Experience: 2 years as Product Designer creating mobile app mockups and conducting usability tests.
